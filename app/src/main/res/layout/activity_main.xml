@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="#F3F6FB" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="20dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="ANLIK ÇEVİRİ" android:textColor="#101828" android:textSize="25sp"
+            android:textStyle="bold" android:letterSpacing="0.04" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="English  →  Türkçe  •  Canlı sesli çeviri" android:textColor="#667085"
+            android:textSize="14sp" android:layout_marginTop="5dp" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:padding="18dp" android:layout_marginTop="22dp"
+            android:background="#FFFFFF">
+            <TextView android:id="@+id/statusText" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:text="Hazır" android:textColor="#344054"
+                android:textStyle="bold" android:textSize="16sp" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="İngilizce konuşma" android:textColor="#667085" android:textSize="13sp"
+                android:layout_marginTop="18dp" />
+            <TextView android:id="@+id/sourceText" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:minHeight="85dp" android:gravity="top"
+                android:text="Mikrofon başlatıldığında konuşma burada görünecek."
+                android:textColor="#101828" android:textSize="18sp" android:paddingTop="8dp" />
+            <View android:layout_width="match_parent" android:layout_height="1dp"
+                android:background="#EAECF0" android:layout_marginTop="12dp" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="Türkçe çeviri" android:textColor="#667085" android:textSize="13sp"
+                android:layout_marginTop="16dp" />
+            <TextView android:id="@+id/translatedText" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:minHeight="85dp" android:gravity="top"
+                android:text="Türkçe çeviri burada görünecek."
+                android:textColor="#175CD3" android:textSize="20sp" android:textStyle="bold"
+                android:paddingTop="8dp" />
+        </LinearLayout>
+        <Button android:id="@+id/startButton" android:layout_width="match_parent"
+            android:layout_height="56dp" android:text="ÇEVİRİYİ BAŞLAT"
+            android:textStyle="bold" android:layout_marginTop="22dp" />
+        <Button android:id="@+id/stopButton" android:layout_width="match_parent"
+            android:layout_height="52dp" android:text="DURDUR" android:enabled="false"
+            android:layout_marginTop="8dp" />
+        <Button android:id="@+id/clearButton" android:layout_width="match_parent"
+            android:layout_height="48dp" android:text="METİNLERİ TEMİZLE"
+            android:layout_marginTop="8dp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="İpucu: Türkçe sesin kulaklığa gitmesi için kulaklığınızı telefona bağlayın. Ses çıkışı Android tarafından otomatik yönlendirilir."
+            android:textColor="#667085" android:textSize="12sp" android:lineSpacingExtra="3dp"
+            android:layout_marginTop="18dp" />
+        <TextView android:id="@+id/historyText" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:textColor="#475467" android:textSize="13sp"
+            android:layout_marginTop="18dp" />
+    </LinearLayout>
+</ScrollView>
